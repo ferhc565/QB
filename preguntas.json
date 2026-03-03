@@ -1,0 +1,1209 @@
+{
+  "Inglés": {
+    "Primer parcial": [
+      {
+        "pregunta": "1. Choose the correct sentence in present simple. A) She going to school every day.",
+        "opciones": [
+          "She gone to school every day.",
+          "She goes to school every day.",
+          "She go to school every day."
+        ],
+        "respuesta": "She goes to school every day."
+      },
+      {
+        "pregunta": "2. Select the correct past simple form. A) I go to the party yesterday.",
+        "opciones": [
+          "I went to the party yesterday.",
+          "I gone to the party yesterday.",
+          "I going to the party yesterday."
+        ],
+        "respuesta": "I went to the party yesterday."
+      },
+      {
+        "pregunta": "3. Choose the correct negative form. A) He not like math.",
+        "opciones": [
+          "He doesn’t like math.",
+          "He doesn’t likes math.",
+          "He don’t like math."
+        ],
+        "respuesta": "He doesn’t like math."
+      },
+      {
+        "pregunta": "4. Choose the correct question. A) Did you studied yesterday?",
+        "opciones": [
+          "You did study yesterday?",
+          "Do you study yesterday?",
+          "Did you study yesterday?"
+        ],
+        "respuesta": "Did you study yesterday?"
+      },
+      {
+        "pregunta": "5. Choose the correct verb. A) They plays soccer after school.",
+        "opciones": [
+          "They playing soccer after school.",
+          "They play soccer after school.",
+          "They played soccer after school."
+        ],
+        "respuesta": "They play soccer after school."
+      },
+      {
+        "pregunta": "6. Choose the correct WH-question to ask about someone’s routine in the present: A) Where you live?",
+        "opciones": [
+          "Where do you live?",
+          "Where are you live?",
+          "Where did you live?"
+        ],
+        "respuesta": "Where do you live?"
+      },
+      {
+        "pregunta": "7. Choose the correct adverb position. A) Always I am late.",
+        "opciones": [
+          "I late always am.",
+          "I am always late.",
+          "I always am late."
+        ],
+        "respuesta": "I am always late."
+      },
+      {
+        "pregunta": "8. Choose the correct sentence in the simple present tense for daily routines.. A) She have breakfast at 7 a.m.",
+        "opciones": [
+          "She has breakfast at 7 a.m.",
+          "She having breakfast at 7 a.m.",
+          "She had breakfast at 7 a.m."
+        ],
+        "respuesta": "She has breakfast at 7 a.m."
+      },
+      {
+        "pregunta": "9. Choose the correct negative form. A) She doesn’t goes to work.",
+        "opciones": [
+          "She doesn’t go to work.",
+          "She don’t go to work.",
+          "She no go to work."
+        ],
+        "respuesta": "She doesn’t go to work."
+      },
+      {
+        "pregunta": "10. Choose the correct time expression for past. A) Tomorrow",
+        "opciones": [
+          "Now",
+          "Always",
+          "Yesterday"
+        ],
+        "respuesta": "Yesterday"
+      }
+    ],
+    "Segundo parcial": [
+      {
+        "pregunta": "1. Choose the correct sentence in present perfect. I ___ my homework, so now I can relax.",
+        "opciones": [
+          "finish",
+          "finished",
+          "have finished",
+          "finishing."
+        ],
+        "respuesta": "have finished"
+      },
+      {
+        "pregunta": "2. Choose the correct question in the present perfect: A) Have you eaten? ✔",
+        "opciones": [
+          "Did you eaten?",
+          "Have you eat?",
+          "You have eaten?"
+        ],
+        "respuesta": "Did you eaten?"
+      },
+      {
+        "pregunta": "3. Choose the correct sentence about future plans. Next year, I ___ study engineering at university.",
+        "opciones": [
+          "am",
+          "will",
+          "will to",
+          "going"
+        ],
+        "respuesta": "will"
+      },
+      {
+        "pregunta": "4. Choose the best option. I am ___ to visit my grandparents this weekend.",
+        "opciones": [
+          "going",
+          "go",
+          "will",
+          "went"
+        ],
+        "respuesta": "going"
+      },
+      {
+        "pregunta": "5. Choose the correct modal verb. You ___ sleep at least 7 hours before an exam.",
+        "opciones": [
+          "cans",
+          "musts",
+          "should",
+          "should to"
+        ],
+        "respuesta": "should"
+      },
+      {
+        "pregunta": "6. Choose the correct sentence to express ability: A) He driving",
+        "opciones": [
+          "He can drive.",
+          "He cans drive.",
+          "He can to drive."
+        ],
+        "respuesta": "He can drive."
+      },
+      {
+        "pregunta": "7. Select the correct obligation. Students ___ wear their uniform at school.",
+        "opciones": [
+          "must",
+          "must to",
+          "shoulds",
+          "cans"
+        ],
+        "respuesta": "must"
+      },
+      {
+        "pregunta": "8. Choose the correct word used to talk about a period of time I have studied English ___ three years. A) since",
+        "opciones": [
+          "ago",
+          "before",
+          "for"
+        ],
+        "respuesta": "for"
+      },
+      {
+        "pregunta": "9. Choose the correct future prediction. The weather ___ be sunny tomorrow.",
+        "opciones": [
+          "will",
+          "going",
+          "is",
+          "was"
+        ],
+        "respuesta": "will"
+      },
+      {
+        "pregunta": "10. Choose the correct advice. You ___ eat too much junk food.",
+        "opciones": [
+          "don’t",
+          "shouldn’t",
+          "not",
+          "no"
+        ],
+        "respuesta": "shouldn’t"
+      }
+    ],
+    "Tercer parcial": [
+      {
+        "pregunta": "1. Choose the correct zero conditional sentence. If you heat water, it ___.",
+        "opciones": [
+          "will boil",
+          "boiled",
+          "boiling",
+          "boils"
+        ],
+        "respuesta": "boils"
+      },
+      {
+        "pregunta": "2. Choose the correct first conditional. If it rains, I ___ at home.",
+        "opciones": [
+          "stay",
+          "will stay",
+          "staying",
+          "stayed"
+        ],
+        "respuesta": "will stay"
+      },
+      {
+        "pregunta": "3. Choose the correct passive voice. The homework ___ by the teacher every day.",
+        "opciones": [
+          "checks",
+          "checking",
+          "is checked",
+          "check"
+        ],
+        "respuesta": "is checked"
+      },
+      {
+        "pregunta": "4. Choose the correct connector. I didn’t go to school yesterday ___ I was sick.",
+        "opciones": [
+          "because",
+          "although",
+          "but",
+          "so"
+        ],
+        "respuesta": "because"
+      },
+      {
+        "pregunta": "5. Select the correct phrasal verb. I need to ___ my notes before the exam.",
+        "opciones": [
+          "look after",
+          "look up",
+          "look over",
+          "look for"
+        ],
+        "respuesta": "look over"
+      },
+      {
+        "pregunta": "6. Choose the correct relative clause. The teacher ___ teaches us English is very patient.",
+        "opciones": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "respuesta": "who"
+      },
+      {
+        "pregunta": "7. Choose the correct relative pronoun. This is the book ___ I bought yesterday.",
+        "opciones": [
+          "who",
+          "where",
+          "when",
+          "which"
+        ],
+        "respuesta": "which"
+      },
+      {
+        "pregunta": "8.Choose the correct phrasal verb. Please ___ your phone during the class.",
+        "opciones": [
+          "turn off",
+          "turn on",
+          "turn up",
+          "turn into"
+        ],
+        "respuesta": "turn off"
+      },
+      {
+        "pregunta": "9. Choose the correct form of the verb to complete the passive sentence in the past: The car ___ repaired yesterday. A) being",
+        "opciones": [
+          "is",
+          "was",
+          "be"
+        ],
+        "respuesta": "was"
+      },
+      {
+        "pregunta": "10. Choose the correct first conditional sentence: If she studies, she ___ the test. A) pass",
+        "opciones": [
+          "passing",
+          "passes",
+          "will pass"
+        ],
+        "respuesta": "will pass"
+      }
+    ]
+  },
+  "Matemáticas": {
+    "Primer parcial": [
+      {
+        "pregunta": "¿Qué es probabilidad?",
+        "opciones": [
+          "Medida de qué tan posible es un evento",
+          "Número",
+          "Variable",
+          "Función"
+        ],
+        "respuesta": "Medida de qué tan posible es un evento"
+      },
+      {
+        "pregunta": ". Evento seguro: A) 0",
+        "opciones": [
+          "2",
+          "1/2",
+          "1"
+        ],
+        "respuesta": "1"
+      },
+      {
+        "pregunta": "Probabilidad imposible: A) 1",
+        "opciones": [
+          "0",
+          "1/2",
+          "2"
+        ],
+        "respuesta": "0"
+      },
+      {
+        "pregunta": "La probabilidad va de:",
+        "opciones": [
+          "1 a 10",
+          "5 a 20",
+          "0 a 1",
+          "-1 a 1"
+        ],
+        "respuesta": "0 a 1"
+      },
+      {
+        "pregunta": "Probabilidad de cara en moneda: A) 1/2 ✔",
+        "opciones": [
+          "1/3",
+          "2/3",
+          "1"
+        ],
+        "respuesta": "1/3"
+      },
+      {
+        "pregunta": "Probabilidad de sacar figura en baraja (J,Q,K): 1/4",
+        "opciones": [
+          "1/13",
+          "3/13",
+          "½"
+        ],
+        "respuesta": "3/13"
+      },
+      {
+        "pregunta": "Área de un triángulo base 6 altura 4: 10",
+        "opciones": [
+          "12",
+          "24",
+          "20"
+        ],
+        "respuesta": "12"
+      },
+      {
+        "pregunta": "¿Cuántos grados tiene un triángulo?",
+        "opciones": [
+          "90",
+          "100",
+          "360",
+          "180"
+        ],
+        "respuesta": "180"
+      },
+      {
+        "pregunta": "¿Qué es el radio de un circulo?",
+        "opciones": [
+          "Línea del centro al borde",
+          "Diámetro",
+          "Área",
+          "Lado"
+        ],
+        "respuesta": "Línea del centro al borde"
+      },
+      {
+        "pregunta": ". Perímetro cuadrado lado 7: A) 14",
+        "opciones": [
+          "21",
+          "28",
+          "35"
+        ],
+        "respuesta": "28"
+      }
+    ],
+    "Segundo parcial": [
+      {
+        "pregunta": "¿Qué indica una gráfica?",
+        "opciones": [
+          "Dominio y rango",
+          "Solo dominio",
+          "Solo rango",
+          "Ninguno"
+        ],
+        "respuesta": "Dominio y rango"
+      },
+      {
+        "pregunta": "¿Qué es el dominio?",
+        "opciones": [
+          "Valores de y",
+          "Resultado",
+          "Solo números",
+          "Valores de x"
+        ],
+        "respuesta": "Valores de x"
+      },
+      {
+        "pregunta": "¿Qué es el rango?",
+        "opciones": [
+          "Valores de x",
+          "Valores de y",
+          "Gráfica",
+          "Tabla}"
+        ],
+        "respuesta": "Valores de y"
+      },
+      {
+        "pregunta": "¿Qué es un punto en el plano cartesiano?",
+        "opciones": [
+          "Una ubicación con coordenadas",
+          "Una recta",
+          "Un número",
+          "Un ángulo"
+        ],
+        "respuesta": "Una ubicación con coordenadas"
+      },
+      {
+        "pregunta": "¿Qué es una gráfica constante?",
+        "opciones": [
+          "Vertical",
+          "Curva",
+          "Línea horizontal",
+          "Parábola"
+        ],
+        "respuesta": "Línea horizontal"
+      },
+      {
+        "pregunta": "¿Qué representa el origen?",
+        "opciones": [
+          "(1,1)",
+          "(0,0)",
+          "(2,2)",
+          "(0,1)"
+        ],
+        "respuesta": "(0,0)"
+      },
+      {
+        "pregunta": "Una gráfica creciente indica:",
+        "opciones": [
+          "Disminuye",
+          "Aumenta",
+          "No cambia",
+          "Es constante"
+        ],
+        "respuesta": "Aumenta"
+      },
+      {
+        "pregunta": "¿Qué es el intercepto?",
+        "opciones": [
+          "Rango",
+          "Pendiente",
+          "Dominio",
+          "Donde la recta corta el eje"
+        ],
+        "respuesta": "Donde la recta corta el eje"
+      },
+      {
+        "pregunta": "Una gráfica decreciente indica:",
+        "opciones": [
+          "Disminuye",
+          "Aumenta",
+          "Igual",
+          "No existe"
+        ],
+        "respuesta": "Disminuye"
+      },
+      {
+        "pregunta": "El intercepto en y es:",
+        "opciones": [
+          "Punto en x",
+          "Punto donde x=0",
+          "Pendiente",
+          "Dominio"
+        ],
+        "respuesta": "Punto donde x=0"
+      }
+    ],
+    "Tercer parcial": [
+      {
+        "pregunta": "¿Cuál de las siguientes describe mejor una función?",
+        "opciones": [
+          "Una operación sin orden",
+          "Una relación con muchos resultados",
+          "Un conjunto de números",
+          "Una relación donde cada valor de entrada tiene un solo resultado"
+        ],
+        "respuesta": "Una relación donde cada valor de entrada tiene un solo resultado"
+      },
+      {
+        "pregunta": "En la función f(x) = 3x − 2, ¿cuál es la variable independiente?",
+        "opciones": [
+          "f",
+          "3",
+          "x",
+          "−2"
+        ],
+        "respuesta": "x"
+      },
+      {
+        "pregunta": "Evalúa f(x) = x + 7 cuando x = 3.",
+        "opciones": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "respuesta": "10"
+      },
+      {
+        "pregunta": "¿Qué representa la pendiente? A) Intersección",
+        "opciones": [
+          "Cambio de y respecto a x",
+          "Punto",
+          "Área"
+        ],
+        "respuesta": "Cambio de y respecto a x"
+      },
+      {
+        "pregunta": "Si la pendiente es negativa, la recta: A) Baja ✔",
+        "opciones": [
+          "Sube",
+          "Horizontal",
+          "Vertical"
+        ],
+        "respuesta": "Sube"
+      },
+      {
+        "pregunta": "¿Qué tipo de función es f(x) = x²?",
+        "opciones": [
+          "Lineal",
+          "Constante",
+          "Cuadrática",
+          "Racional"
+        ],
+        "respuesta": "Cuadrática"
+      },
+      {
+        "pregunta": "¿Cuál de las siguientes es una función lineal?",
+        "opciones": [
+          "x²",
+          "1/x",
+          "√x",
+          "2x + 3"
+        ],
+        "respuesta": "2x + 3"
+      },
+      {
+        "pregunta": "Si f(x) = x − 4, ¿cuál es f(9)?",
+        "opciones": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "respuesta": "5"
+      },
+      {
+        "pregunta": "Si x aumenta, y aumenta en una función positiva. Esto es: A) Creciente ✔",
+        "opciones": [
+          "Decreciente",
+          "Constante",
+          "Irregular"
+        ],
+        "respuesta": "Decreciente"
+      },
+      {
+        "pregunta": "Si dos rectas tienen igual pendiente, son: A) Perpendiculares",
+        "opciones": [
+          "Paralelas",
+          "Iguales",
+          "Diferentes"
+        ],
+        "respuesta": "Paralelas"
+      }
+    ]
+  },
+  "Física": {
+    "Primer parcial": [
+      {
+        "pregunta": "¿Qué es la velocidad?",
+        "opciones": [
+          "Tiempo",
+          "Masa",
+          "Cambio de posición con dirección",
+          "Solo distancia"
+        ],
+        "respuesta": "Cambio de posición con dirección"
+      },
+      {
+        "pregunta": "¿Qué mide la rapidez?",
+        "opciones": [
+          "Fuerza",
+          "Distancia en cierto tiempo",
+          "Dirección",
+          "Masa"
+        ],
+        "respuesta": "Distancia en cierto tiempo"
+      },
+      {
+        "pregunta": "¿Qué es la aceleración?",
+        "opciones": [
+          "Tiempo",
+          "Fuerza",
+          "Cambio de velocidad",
+          "Distancia"
+        ],
+        "respuesta": "Cambio de velocidad"
+      },
+      {
+        "pregunta": "¿Qué tipo de movimiento tiene velocidad constante?",
+        "opciones": [
+          "MRUA",
+          "Circular",
+          "MRU",
+          "Caída libre"
+        ],
+        "respuesta": "MRU"
+      },
+      {
+        "pregunta": "¿Qué ocurre en el MRUA?",
+        "opciones": [
+          "No hay tiempo",
+          "Cambia la velocidad",
+          "No hay movimiento",
+          "Velocidad constante"
+        ],
+        "respuesta": "Cambia la velocidad"
+      },
+      {
+        "pregunta": "¿Qué causa la caída libre?",
+        "opciones": [
+          "Fuerza",
+          "Masa",
+          "Tiempo",
+          "Gravedad"
+        ],
+        "respuesta": "Gravedad"
+      },
+      {
+        "pregunta": "¿Qué unidad se utiliza para medir la aceleración?",
+        "opciones": [
+          "kg",
+          "m/s",
+          "N",
+          "m/s²"
+        ],
+        "respuesta": "m/s²"
+      },
+      {
+        "pregunta": "Si la aceleración es cero, el objeto:",
+        "opciones": [
+          "Está en reposo",
+          "Tiene velocidad constante",
+          "Está cayendo",
+          "Tiene fricción"
+        ],
+        "respuesta": "Tiene velocidad constante"
+      },
+      {
+        "pregunta": "En el vacío, ¿cómo caen los objetos?",
+        "opciones": [
+          "El más pesado primero",
+          "Depende de la forma",
+          "Caen igual",
+          "Depende del tamaño"
+        ],
+        "respuesta": "Caen igual"
+      },
+      {
+        "pregunta": "Si un objeto desacelera, su aceleración es:",
+        "opciones": [
+          "Positiva",
+          "Cero",
+          "Constante",
+          "Negativa"
+        ],
+        "respuesta": "Negativa"
+      }
+    ],
+    "Segundo parcial": [
+      {
+        "pregunta": "¿Qué es una fuerza?",
+        "opciones": [
+          "Energía",
+          "Empuje o jalón",
+          "Tiempo",
+          "Masa"
+        ],
+        "respuesta": "Empuje o jalón"
+      },
+      {
+        "pregunta": "Primera ley de Newton explica:",
+        "opciones": [
+          "Trabajo",
+          "Energía",
+          "Inercia",
+          "Calor"
+        ],
+        "respuesta": "Inercia"
+      },
+      {
+        "pregunta": "¿Qué es la inercia?",
+        "opciones": [
+          "Resistencia al cambio de movimiento",
+          "Energía",
+          "Fuerza",
+          "Peso"
+        ],
+        "respuesta": "Resistencia al cambio de movimiento"
+      },
+      {
+        "pregunta": "La segunda ley de Newton se expresa como:",
+        "opciones": [
+          "E = mc²",
+          "V = d/t",
+          "P = F/A",
+          "F = m·a"
+        ],
+        "respuesta": "F = m·a"
+      },
+      {
+        "pregunta": "Si la masa aumenta y la fuerza es igual, la aceleración:",
+        "opciones": [
+          "Aumenta",
+          "Desaparece",
+          "No cambia",
+          "Disminuye"
+        ],
+        "respuesta": "Disminuye"
+      },
+      {
+        "pregunta": "¿Qué es masa?",
+        "opciones": [
+          "Fuerza",
+          "Cantidad de materia",
+          "Peso",
+          "Energía"
+        ],
+        "respuesta": "Cantidad de materia"
+      },
+      {
+        "pregunta": "¿Qué es peso?",
+        "opciones": [
+          "Masa",
+          "Energía",
+          "Fuerza de gravedad",
+          "Tiempo"
+        ],
+        "respuesta": "Fuerza de gravedad"
+      },
+      {
+        "pregunta": "Si la fuerza neta es cero, el objeto:",
+        "opciones": [
+          "Acelera",
+          "Mantiene su movimiento",
+          "Se detiene",
+          "Cambia dirección"
+        ],
+        "respuesta": "Mantiene su movimiento"
+      },
+      {
+        "pregunta": "¿Por qué no sentimos el movimiento de la Tierra?",
+        "opciones": [
+          "No se mueve",
+          "Inercia",
+          "Energía",
+          "Fuerza"
+        ],
+        "respuesta": "Inercia"
+      },
+      {
+        "pregunta": "¿Qué ley explica caminar?",
+        "opciones": [
+          "Primera",
+          "Segunda",
+          "Tercera",
+          "Ninguna"
+        ],
+        "respuesta": "Tercera"
+      }
+    ],
+    "Tercer parcial": [
+      {
+        "pregunta": "¿Qué es trabajo en física?",
+        "opciones": [
+          "Esfuerzo",
+          "Fuerza aplicada a una distancia",
+          "Tiempo",
+          "Masa"
+        ],
+        "respuesta": "Fuerza aplicada a una distancia"
+      },
+      {
+        "pregunta": "La unidad del trabajo es:",
+        "opciones": [
+          "Newton",
+          "Kelvin",
+          "Joule",
+          "Wat"
+        ],
+        "respuesta": "Joule"
+      },
+      {
+        "pregunta": "¿Qué es la energía?",
+        "opciones": [
+          "Tiempo",
+          "Masa",
+          "Fuerza",
+          "Capacidad de realizar trabajo"
+        ],
+        "respuesta": "Capacidad de realizar trabajo"
+      },
+      {
+        "pregunta": "La energía cinética depende de:",
+        "opciones": [
+          "Temperatura",
+          "Altura",
+          "Movimiento",
+          "Tiempo"
+        ],
+        "respuesta": "Movimiento"
+      },
+      {
+        "pregunta": "La energía potencial depende de:",
+        "opciones": [
+          "Velocidad",
+          "Dirección",
+          "Tiempo",
+          "Altura"
+        ],
+        "respuesta": "Altura"
+      },
+      {
+        "pregunta": "¿Qué establece la conservación de la energía?",
+        "opciones": [
+          "Se crea",
+          "Se transforma",
+          "Se pierde",
+          "No existe"
+        ],
+        "respuesta": "Se transforma"
+      },
+      {
+        "pregunta": "Unidad de potencia:",
+        "opciones": [
+          "Watt",
+          "Joule",
+          "Newton",
+          "Kelvin"
+        ],
+        "respuesta": "Watt"
+      },
+      {
+        "pregunta": "Ejemplo de transformación:",
+        "opciones": [
+          "Motor",
+          "Calor",
+          "Masa",
+          "Eléctrica a mecánica"
+        ],
+        "respuesta": "Eléctrica a mecánica"
+      },
+      {
+        "pregunta": "¿Por qué una montaña rusa acelera al bajar?",
+        "opciones": [
+          "Se crea energía",
+          "La energía potencial se transforma en cinética",
+          "Se pierde energía",
+          "No cambia"
+        ],
+        "respuesta": "La energía potencial se transforma en cinética"
+      },
+      {
+        "pregunta": "¿Qué energía tiene un auto en movimiento?",
+        "opciones": [
+          "Potencial",
+          "Cinética",
+          "Nuclear",
+          "Térmica"
+        ],
+        "respuesta": "Cinética"
+      }
+    ]
+  },
+  "Conciencia Histórica": {
+    "Primer parcial": [
+      {
+        "pregunta": "¿Cuál fue el principal cambio que provocó la Revolución Industrial?",
+        "opciones": [
+          "Desaparición del comercio",
+          "Uso de máquinas en la producción",
+          "Expansión de la agricultura",
+          "Aislamiento de los países"
+        ],
+        "respuesta": "Uso de máquinas en la producción"
+      },
+      {
+        "pregunta": "¿En qué país comenzó la Revolución Industrial?",
+        "opciones": [
+          "Alemania",
+          "Estados Unidos",
+          "Inglaterra",
+          "Francia"
+        ],
+        "respuesta": "Inglaterra"
+      },
+      {
+        "pregunta": "¿Qué invento fue fundamental para el desarrollo industrial?",
+        "opciones": [
+          "Automóvil",
+          "Internet",
+          "Teléfono",
+          "Máquina de vapor"
+        ],
+        "respuesta": "Máquina de vapor"
+      },
+      {
+        "pregunta": "¿Qué sistema económico se fortaleció durante la industrialización?",
+        "opciones": [
+          "Feudalismo",
+          "Comunismo",
+          "Capitalismo",
+          "Socialismo"
+        ],
+        "respuesta": "Capitalismo"
+      },
+      {
+        "pregunta": "¿Qué significa el término imperialismo?",
+        "opciones": [
+          "Intercambio cultural",
+          "Cooperación internacional",
+          "Unión de países",
+          "Dominio político y económico de un país sobre otro"
+        ],
+        "respuesta": "Dominio político y económico de un país sobre otro"
+      },
+      {
+        "pregunta": "¿Cuál era el principal objetivo del imperialismo?",
+        "opciones": [
+          "Promover la democracia",
+          "Defender los derechos humanos",
+          "Conseguir recursos y mercados",
+          "Mejorar la educación"
+        ],
+        "respuesta": "Conseguir recursos y mercados"
+      },
+      {
+        "pregunta": "¿Qué región fue más afectada por el imperialismo europeo?",
+        "opciones": [
+          "América",
+          "Oceanía",
+          "Europa",
+          "África"
+        ],
+        "respuesta": "África"
+      },
+      {
+        "pregunta": "¿Qué grupo social creció durante la Revolución Industrial?",
+        "opciones": [
+          "Nobleza",
+          "Sacerdotes",
+          "Obreros",
+          "Campesinos"
+        ],
+        "respuesta": "Obreros"
+      },
+      {
+        "pregunta": "¿Cuál fue un problema social de este periodo?",
+        "opciones": [
+          "Igualdad social",
+          "Paz mundial",
+          "Mejores salarios",
+          "Explotación laboral"
+        ],
+        "respuesta": "Explotación laboral"
+      },
+      {
+        "pregunta": "¿Por qué la Revolución Industrial es importante para la actualidad?",
+        "opciones": [
+          "Porque eliminó el comercio",
+          "Porque terminó la historia",
+          "Porque solo afectó a Europa",
+          "Porque cambió la forma de vivir y producir"
+        ],
+        "respuesta": "Porque cambió la forma de vivir y producir"
+      }
+    ],
+    "Segundo parcial": [
+      {
+        "pregunta": "¿Cuál es el objetivo principal de una revolución social?",
+        "opciones": [
+          "Promover el comercio",
+          "Evitar conflictos",
+          "Cambiar el sistema político y social",
+          "Mantener el sistema"
+        ],
+        "respuesta": "Cambiar el sistema político y social"
+      },
+      {
+        "pregunta": "¿Cuál fue una causa principal de la Revolución Mexicana?",
+        "opciones": [
+          "Paz social",
+          "Globalización",
+          "Exceso de democracia",
+          "Desigualdad social y falta de derechos"
+        ],
+        "respuesta": "Desigualdad social y falta de derechos"
+      },
+      {
+        "pregunta": "¿Qué estableció la Constitución de 1917?",
+        "opciones": [
+          "Dictadura",
+          "Monarquía",
+          "Derechos sociales y laborales",
+          "Feudalismo"
+        ],
+        "respuesta": "Derechos sociales y laborales"
+      },
+      {
+        "pregunta": "Un derecho social incluido fue:",
+        "opciones": [
+          "Colonización",
+          "Esclavitud",
+          "Trabajo infantil",
+          "Educación"
+        ],
+        "respuesta": "Educación"
+      },
+      {
+        "pregunta": "¿Quién fue un líder agrarista importante en la Revolución Mexicana?",
+        "opciones": [
+          "Porfirio Díaz",
+          "Miguel Hidalgo",
+          "Benito Juárez",
+          "Emiliano Zapata"
+        ],
+        "respuesta": "Emiliano Zapata"
+      },
+      {
+        "pregunta": "¿Cómo se define la Guerra Fría?",
+        "opciones": [
+          "Conflicto armado directo",
+          "Guerra religiosa",
+          "Guerra económica",
+          "Conflicto político e ideológico"
+        ],
+        "respuesta": "Conflicto político e ideológico"
+      },
+      {
+        "pregunta": "¿Qué países fueron las principales potencias durante la Guerra Fría?",
+        "opciones": [
+          "México y Brasil",
+          "Japón y China",
+          "Francia y Alemania",
+          "Estados Unidos y la URSS"
+        ],
+        "respuesta": "Estados Unidos y la URSS"
+      },
+      {
+        "pregunta": "¿Qué partido dominó la política en el siglo XX?",
+        "opciones": [
+          "PAN",
+          "Morena",
+          "PRD",
+          "PRI"
+        ],
+        "respuesta": "PRI"
+      },
+      {
+        "pregunta": "¿Qué cambio político ocurrió a finales del siglo XX?",
+        "opciones": [
+          "Dictadura",
+          "Imperio",
+          "Monarquía",
+          "Transición democrática"
+        ],
+        "respuesta": "Transición democrática"
+      },
+      {
+        "pregunta": "¿Qué significa democracia?",
+        "opciones": [
+          "Gobierno militar",
+          "Dictadura",
+          "Gobierno del pueblo",
+          "Monarquía"
+        ],
+        "respuesta": "Gobierno del pueblo"
+      }
+    ],
+    "Tercer parcial": [
+      {
+        "pregunta": "¿Qué significa la globalización en el contexto de México?",
+        "opciones": [
+          "Colonización",
+          "Guerra",
+          "Integración económica y cultural con otros países",
+          "Aislamiento"
+        ],
+        "respuesta": "Integración económica y cultural con otros países"
+      },
+      {
+        "pregunta": "¿Qué significa TLCAN?",
+        "opciones": [
+          "Transporte Local Comercial",
+          "Tratado de Luz y Carbón",
+          "Ninguna",
+          "Tratado de Libre Comercio"
+        ],
+        "respuesta": "Tratado de Libre Comercio"
+      },
+      {
+        "pregunta": "¿En qué año inició el TLCAN?",
+        "opciones": [
+          "1980",
+          "2000",
+          "1970",
+          "1994"
+        ],
+        "respuesta": "1994"
+      },
+      {
+        "pregunta": "¿Cuál es una ventaja de la globalización para México?",
+        "opciones": [
+          "Aislamiento",
+          "Menos inversión",
+          "Mayor comercio internacional",
+          "Menos tecnología"
+        ],
+        "respuesta": "Mayor comercio internacional"
+      },
+      {
+        "pregunta": "¿Qué sector ha crecido con la globalización en México?",
+        "opciones": [
+          "Agricultura tradicional",
+          "Manufactura",
+          "Pesca",
+          "Minería artesanal"
+        ],
+        "respuesta": "Manufactura"
+      },
+      {
+        "pregunta": "¿Qué presidente realizó la expropiación petrolera?",
+        "opciones": [
+          "Díaz",
+          "Fox",
+          "Carranza",
+          "Cárdenas"
+        ],
+        "respuesta": "Cárdenas"
+      },
+      {
+        "pregunta": "¿Qué empresa surgió tras la expropiación petrolera?",
+        "opciones": [
+          "TELMEX",
+          "Nissan",
+          "CFE",
+          "PEMEX"
+        ],
+        "respuesta": "PEMEX"
+      },
+      {
+        "pregunta": "¿Qué es democracia?",
+        "opciones": [
+          "Gobierno militar",
+          "Gobierno secreto",
+          "Gobierno del rey",
+          "Gobierno por elección del pueblo"
+        ],
+        "respuesta": "Gobierno por elección del pueblo"
+      },
+      {
+        "pregunta": "¿Qué es una elección?",
+        "opciones": [
+          "Un deporte",
+          "Una fiesta",
+          "Un concurso",
+          "Una votación"
+        ],
+        "respuesta": "Una votación"
+      },
+      {
+        "pregunta": "¿Qué es un país soberano?",
+        "opciones": [
+          "Que lo gobierna otro país",
+          "Que no tiene leyes",
+          "Que no tiene territorio",
+          "Que se gobierna a sí mismo"
+        ],
+        "respuesta": "Que se gobierna a sí mismo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+}
+.bg {
+  position: fixed;
+  inset: 0;
+  background: url('img/background.png');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.45;
+}
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.logo {
+  width: 80px;
+  display: block;
+  margin: 0 auto;
+}
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.card {
+  background: #050b18;
+  color: white;
+  padding: 20px;
+  border-radius: 24px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.7);
+  margin-bottom: 20px;
+}
+#category-list button,
+#partial-list button {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 999px;
+  border: none;
+  color: white;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(90deg,#2563eb,#ec4899);
+  color: white;
+  font-size: 1.05rem;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.config {
+  width: 100%;
+  padding: 10px;
+  background: #111827;
+  color: white;
+  border-radius: 999px;
+  border: 1px solid #374151;
+  cursor: pointer;
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+.modal-box {
+  background: white;
+  color: #111827;
+  padding: 20px;
+  border-radius: 18px;
+  width: 80%;
+  max-width: 360px;
+}
+.times button {
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+.opt {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 999px;
+  border: none;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+}
+
+
+.timer {
+  text-align: right;
+  font-size: 0.9rem;
+  color: #93c5fd;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+
+/* Feedback inmediato */
+.feedback{
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  font-weight: 700;
+  line-height: 1.35;
+  display: none;
+}
+.feedback.ok{ display:block; border-color: rgba(34,197,94,0.45); }
+.feedback.bad{ display:block; border-color: rgba(239,68,68,0.45); }
+
+.opt.correct{
+  outline: 2px solid rgba(34,197,94,0.9);
+}
+.opt.wrong{
+  outline: 2px solid rgba(239,68,68,0.9);
+  opacity: 0.95;
+}
+.btn:disabled{
+  opacity: 0.55;
+  cursor: not-allowed;
+}

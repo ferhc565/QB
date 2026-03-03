@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizzyBrain</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="container">
+    <header>
+      <img src="img/logo.png" class="logo" alt="QuizzyBrain">
+      <h1>QuizzyBrain</h1>
+      <p>Pon a prueba tu memoria y concentración</p>
+    </header>
+
+    <main class="card" id="category-screen">
+      <h2>Elige una materia</h2>
+      <p>Selecciona la materia con la que quieres practicar.</p>
+      <div id="category-list"></div>
+    </main>
+
+    <main class="card" id="partial-screen" style="display:none;">
+      <h2 id="partial-title"></h2>
+      <p>Elige el parcial.</p>
+      <div id="partial-list"></div>
+      <button id="partial-back-btn" class="btn">Volver a materias</button>
+    </main>
+
+    <main class="card" id="quiz-screen" style="display:none;">
+      <h2 id="quiz-title"></h2>
+      <p id="question"></p>
+      <div id="options"></div>
+      <button id="next-btn" class="btn">Siguiente</button>
+      <p id="progress"></p>
+    </main>
+
+    <main class="card" id="result-screen" style="display:none;">
+      <h2>Resultados</h2>
+      <p id="result"></p>
+      <button id="back-btn" class="btn">Volver</button>
+    </main>
+  </div>
+
+  <audio id="bgMusic" src="assets/audio/bg.mp3?v=13" loop preload="auto"></audio>
+
+  <script src="app.js?v=13"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
